@@ -1,45 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trigonometry Calculator | Math Nexus</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Trigonometry Calculator | Math Nexus</title>
 
-    <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="./css/style.css">
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
-    <script type="module" src="./js/trigonometry.js" defer></script>
-</head>
-<body>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+        <script type="module" src="./js/main.js" defer></script>
+        <script type="module" src="./js/trigonometry.js" defer></script>
+    </head>
 
-<header>
-    <h1>Trigonometry Calculator</h1>
+    <body>
+        <header id="main-header"></header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="statistics.html">Statistics</a>
-        <a href="calculus.html">Calculus</a>
-    </nav>
-</header>
+        <main class="container">
+            <h2>Trigonometry Calculator</h2>
+            <p>Calculate angles.</p>
 
-<main class="container">
-    <h2>Angle Calculator</h2>
+            <input type="number" id="angle" placeholder="Enter angle in degrees">
+            <button id="trigBtn">Calculate</button>
 
-    <input type="number" id="angle" placeholder="Enter angle in degrees">
+            <section class="results">
+                <h3>Results</h3>
+                <p>sin(x): <span id="sinResult"></span></p>
+                <p>cos(x): <span id="cosResult"></span></p>
+                <p>tan(x): <span id="tanResult"></span></p>
+            </section>
 
-    <button id="trigBtn">Calculate</button>
+            <section class="history">
+                <h2>Recent Calculations</h2>
+                <ul id="history"></ul>
+            </section>
+        </main>
 
-    <section class="results">
-        <h3>Results</h3>
-        <p>sin(x): <span id="sinResult"></span></p>
-        <p>cos(x): <span id="cosResult"></span></p>
-        <p>tan(x): <span id="tanResult"></span></p>
-    </section>
-</main>
-
-<footer>
-    <p>Math Nexus • Trigonometry Tools</p>
-</footer>
-
-</body>
+        <footer id="main-footer"></footer>
+    </body>
 </html>

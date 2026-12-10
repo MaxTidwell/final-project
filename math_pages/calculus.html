@@ -1,43 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculus Calculator | Math Nexus</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calculus Calculator | Math Nexus</title>
 
-    <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="./css/style.css">
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
-    <script type="module" src="./js/calculus.js" defer></script>
-</head>
-<body>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+        <script type="module" src="./js/main.js" defer></script>
+        <script type="module" src="./js/calculus.js" defer></script>
+    </head>
 
-<header>
-    <h1>Calculus Calculator</h1>
+    <body>
+        <header id="main-header"></header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="statistics.html">Statistics</a>
-        <a href="trigonometry.html">Trigonometry</a>
-    </nav>
-</header>
+        <main class="container">
+            <h2>Derivative Calculator</h2>
 
-<main class="container">
-    <h2>Derivative Calculator</h2>
-    <input type="text" id="equation" placeholder="Example: x^3 + 4*x + 2">
+            <input type="text" id="equation" placeholder="Example: x^3 + 4*x + 2">
+            <button id="deriveBtn"> Find Derivative </button>
 
-    <button id="deriveBtn"> Find Derivative </button>
+            <section class="results">
+                <h3>Derivative</h3>
+                <p id="derivativeResult"></p>
+            </section>
 
-    <section class="results">
-        <h3>Derivative</h3>
-        <p id="derivativeResult"></p>
-    </section>
+            <section class="history">
+                <h2>Recent Calculations</h2>
+                <ul id="history"></ul>
+            </section>
+        </main>
 
-</main>
-
-<footer>
-    <p>Math Nexus • Calculus Tools</p>
-</footer>
-
-</body>
+        <footer id="main-footer"></footer>
+    </body>
 </html>

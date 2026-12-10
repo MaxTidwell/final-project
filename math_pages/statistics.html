@@ -1,48 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Statistics Calculator | Math Nexus</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Statistics Calculator | Math Nexus</title>
 
-    <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="./css/style.css">
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
-    <script type="module" src="./js/statistics.js" defer></script>
-</head>
-<body>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+        <script type="module" src="./js/main.js" defer></script>
+        <script type="module" src="./js/statistics.js" defer></script>
+    </head>
 
-<header>
-    <h1>Statistics Calculator</h1>
+    <body>
+        <header id="main-header"></header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="trigonometry.html">Trigonometry</a>
-        <a href="calculus.html">Calculus</a>
-    </nav>
-</header>
+        <main class="container">
+            <h2>Statistics Calculator</h2>
+            <p>Enter numbers separated by commas.</p>
 
-<main class="container">
+            <input type="text" id="numbers" placeholder="Example: 5, 10, 15, 20">
 
-    <h2>Enter Numbers</h2>
-    <p>Separate values with commas.</p>
+            <button id="calculateStats">Calculate</button>
 
-    <input type="text" id="numbers" placeholder="Example: 5, 10, 15, 20">
+            <section class="results">
+                <h3>Results</h3>
 
-    <button id="calculateStats">Calculate Statistics</button>
+                <p>Mean: <span id="mean"></span></p>
+                <p>Median: <span id="median"></span></p>
+                <p>Standard Deviation: <span id="std"></span></p>
+                <p>Variance: <span id="variance"></span></p>
+            </section>
 
-    <section class="results">
-        <h3>Results</h3>
-        <p>Mean: <span id="mean"></span></p>
-        <p>Median: <span id="median"></span></p>
-        <p>Standard Deviation: <span id="std"></span></p>
-        <p>Variance: <span id="variance"></span></p>
-    </section>
-</main>
+            <section class="history">
+                <h2>Recent Calculations</h2>
+                <ul id="history"></ul>
+            </section>
+        </main>
 
-<footer>
-    <p>Math Nexus • Statistics Tools</p>
-</footer>
-
-</body>
+        <footer id="main-footer"></footer>
+    </body>
 </html>
