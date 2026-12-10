@@ -29,3 +29,11 @@ export function displayHistory() {
         `)
         .join("");
 }
+
+export function clearHistory() {
+    localStorage.removeItem("history");
+    const historyContainer = document.querySelector("#history");
+    if (historyContainer) {
+        historyContainer.innerHTML = "";
+    }
+}

@@ -1,5 +1,5 @@
 import { loadHeaderFooter } from "./utils.mjs";
-import { displayHistory } from "./history.mjs";
+import { clearHistory, displayHistory } from "./history.mjs";
 
 document.addEventListener("DOMContentLoaded", () => {
     loadHeaderFooter();
@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 const calculateBtn = document.querySelector("#calculate-btn");
 
-if (calculateBtn){
+if (calculateBtn) {
     calculateBtn.addEventListener("click", () =>{
         const expression = document.querySelector("#expression").value;
 
@@ -20,3 +20,11 @@ if (calculateBtn){
         }
     })
 };
+
+const clearBtn = document.querySelector("#clearHistory");
+
+if (clearBtn) {
+    clearBtn.addEventListener("click", () => {
+        clearHistory();
+    })
+}
