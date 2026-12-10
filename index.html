@@ -3,112 +3,94 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="">
+    <meta name="description" content="Math Nexus - a collection of calculators for statistics, algebra, calculus, trigonometry, and more.">
     <meta name="author" content="Max_Tidwell">
 
-    <title>Three Column Portfolio Template for Bootstrap 3</title>
+    <title>Math Nexus | Multi-Topic calculator</title>
 
-    <link href=".//css/style.css" rel="stylesheet">
+    <link href="./css/style.css" rel="stylesheet">
+
+    <!-- MathJS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+    <script type="module" src="./js/main.js" defer></script>
   </head>
 
   <body>
+    <header class="divider" id="main-header"></header>
 
-    <nav class="navbar navbar-fixed-top navbar-inverse" role="navigation">
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="http://startbootstrap.com">Start Bootstrap</a>
-        </div>
+    <main class="container">
+        <!-- Hero -->
+        <section class="hero">
+            <h2>Calculators for Every Branch of Mathematics</h2>
+            <p>Solve equations, analyze data, evaluate functions and explore mathematics using powerful tools built with MathJS.</p>
+        </section>
 
-        <!-- Collect the nav links, forms, and other content for toggling -->
-        <div class="collapse navbar-collapse navbar-ex1-collapse">
-          <ul class="nav navbar-nav">
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div><!-- /.navbar-collapse -->
-      </div><!-- /.container -->
-    </nav>
+        <!-- Quote Section -->
+        <section class="quote-section">
+            <h2>Daily Inspiration</h2>
+            <blockquote id="quote">Loading inspirational quote...</blockquote>
+            <p id="author"></p>
+        </section>
 
-    <div class="container">
+        <!-- Quick Calculator -->
+        <section class="quick-calculator">
+            <h2>Quick Calculator</h2>
+            <div class="calculator-box">
+                <input type="text" id="expression" placeholder="Example: 5 * (8 + 2)">
+                <button id="calculate-btn">Calculate</button>
+            </div>
+            <div id="result"></div>
+        </section>
 
-      <div class="row">
+        <!-- Categories -->
+        <section class="categories">
+            <h2>Math Categories</h2>
+            <div class="card-grid">
+                <!-- Statistics -->
+                <article class="card">
+                    <a href="statistics.html">
+                        <img src="./images/statistics.jpg" alt="Statistics Calculator"></a>
+                    <h3>Statistics</h3>
+                    <p>Calculate mean, median, mode, variance, and standard deviation.</p>
+                </article>
 
-        <div class="col-lg-12">
-          <h1 class="page-header">3 Col Portfolio <small>Showcase Your Work</small></h1>
-        </div>
+                <!-- Algebra -->
+                <article class="card">
+                    <a href="algebra.html"><img src="./images/algebra.jpg"alt="Algebra Calculator"></a>
+                    <h3>Algebra</h3>
+                    <p>Evaluate expressions, simplify equations, and solve algebraic problems.</p>
+                </article>
 
-      </div>
+                <!-- Geometry -->
+                <article class="card">
+                    <a href="geometry.html"><img src="./images/geometry.jpg" alt="Geometry Calculator"></a>
+                    <h3>Geometry</h3>
+                    <p>Find area, perimeter, volume, and geometric measurements.</p>
+                </article>
 
-      <div class="row">
+                <!-- Trigonometry -->
+                <article class="card">
+                    <a href="trigonometry.html"><img src="./images/trig.jpg" alt="Trigonometry Calculator"></a>
+                    <h3>Trigonometry</h3>
+                    <p>Solve sine, cosine, tangent, and triangle calculations.</p>
+                </article>
 
-        <div class="col-md-4 portfolio-item">
-          <a href="#project-link"><img class="img-responsive" src="http://placehold.it/700x400"></a>
-          <h3><a href="#project-link">Project Name</a></h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam viverra euismod odio, gravida pellentesque urna varius vitae.</p>
-        </div>
+                <!-- Calculus -->
+                <article class="card">
+                    <a href="calculus.html"><img src="./images/calculus.jpg" alt="Calculus Calculator"></a>
+                    <h3>Calculus</h3>
+                    <p>Calculate derivatives, limits, and evaluate mathematical functions.</p>
+                </article>
 
-        <div class="col-md-4 portfolio-item">
-          <a href="#project-link"><img class="img-responsive" src="http://placehold.it/700x400"></a>
-          <h3><a href="#project-link">Project Name</a></h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam viverra euismod odio, gravida pellentesque urna varius vitae.</p>
-        </div>
-
-        <div class="col-md-4 portfolio-item">
-          <a href="#project-link"><img class="img-responsive" src="http://placehold.it/700x400"></a>
-          <h3><a href="#project-link">Project Name</a></h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam viverra euismod odio, gravida pellentesque urna varius vitae.</p>
-        </div>
-
-      </div>
-
-      <hr>
-
-      <div class="row text-center">
-        
-        <div class="col-lg-12">
-          <ul class="pagination">
-            <li><a href="#">&laquo;</a></li>
-            <li class="active"><a href="#">1</a></li>
-            <li><a href="#">2</a></li>
-            <li><a href="#">3</a></li>
-            <li><a href="#">4</a></li>
-            <li><a href="#">5</a></li>
-            <li><a href="#">&raquo;</a></li>
-          </ul>        
-        </div>
-
-      </div>
-
-    </div><!-- /.container -->
-
-    <div class="container">
-
-      <hr>
-
-      <footer>
-        <div class="row">
-          <div class="col-lg-12">
-            <p>Copyright &copy; Company <span id="getCurrentDate"></span></p>
-          </div>
-        </div>
-      </footer>
-      
-    </div><!-- /.container -->
-
-    <!-- JavaScript -->
-    <script src="js/jquery-1.10.2.js"></script>
-    <script src="js/bootstrap.js"></script>
-    <script type="text/javascript">
-      var dt = new Date();
-      document.getElementById('getCurrentDate').innerHTML = dt.getFullYear();
-    </script>
+                <!-- Unit Converter -->
+                <article class="card">
+                    <a href="converter.html"><img src="./images/converter.jpg" alt="Unit Converter"></a>
+                    <h3>Unit Converter</h3>
+                    <p>Quickly convert units for length, temperature, weight, and more.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer id="main-footer"></footer>
   </body>
-
 </html>
