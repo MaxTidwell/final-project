@@ -108,13 +108,9 @@ body {
 .card {
     background: var(--surface);
     border-radius: 16px;
-
     overflow: hidden;
-
     border: 1px solid var(--border);
-
     box-shadow: 0 6px 20px rgba(0,0,0,.05);
-
     transition: .3s;
 }
 
@@ -143,15 +139,10 @@ body {
 
 .quote-section {
     background: var(--surface);
-
     padding: 2rem;
-
     border-radius: 16px;
-
     border: 1px solid var(--border);
-
     margin-bottom: 3rem;
-
     text-align: center;
 }
 
@@ -163,11 +154,12 @@ body {
     font-size: 1.2rem;
     margin: 1rem 0;
     font-style: italic;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
 }
 
-#author {
-    color: var(--primary);
-    font-weight: bold;
+#quote.show {
+    opacity: 1;
 }
 
 /* Calculators*/
