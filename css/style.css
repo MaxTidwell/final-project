@@ -190,6 +190,12 @@ body {
     margin-bottom: 1rem;
 }
 
+#result {
+	text-align: end;
+	font-size: larger;
+	padding-right: 3rem;
+}
+
 /* Inputs */
 
 input,
