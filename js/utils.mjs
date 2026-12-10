@@ -1,23 +1,20 @@
-
-// header and footer templates
-export function renderWithTemplate(template, parentElement, data, callback) {
-  parentElement.innerHTML = template;
-  if (callback) {
-    callback(data);
-  }
-}
-
-async function loadTemplate(path) {
-  const res = await fetch(path);
-  const template = await res.text();
-  return template;
-}
-
 export async function loadHeaderFooter() {
-  const headerTemplate = await loadTemplate("../partials/header.html");
-  const headerElement = document.querySelector("#main-header");
-  renderWithTemplate(headerTemplate, headerElement);
-  const footerTemplate = await loadTemplate("../partials/footer.html");
-  const footerElement = document.querySelector("#main-footer");
-  renderWithTemplate(footerTemplate, footerElement);
+  const header = document.querySelector("#main-header");
+  const footer = document.querySelector("#main-footer");
+
+  if (header) {
+    const headerResponse =
+      await fetch("./partials/header.html");
+
+    header.innerHTML =
+      await headerResponse.text();
+  }
+
+  if (footer) {
+    const footerResponse =
+      await fetch("./partials/footer.html");
+
+    footer.innerHTML =
+      await footerResponse.text();
+  }
 }
