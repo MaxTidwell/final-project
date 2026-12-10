@@ -1,16 +1,6 @@
-const history = JSON.parse(localStorage.getItem("history")) || [];
-
-history.push(result);
-
-localStorage.setItem(
-    "history",
-    JSON.stringify(history)
-);
-
 export function saveCalculation(calculation) {
 
-    const history =
-        JSON.parse(localStorage.getItem("history")) || [];
+    const history = JSON.parse(localStorage.getItem("history")) || [];
 
     history.unshift(calculation);
 
@@ -31,8 +21,7 @@ export function displayHistory() {
 
     if (!historyContainer) return;
 
-    const history =
-        JSON.parse(localStorage.getItem("history")) || [];
+    const history = JSON.parse(localStorage.getItem("history")) || [];
 
     historyContainer.innerHTML = history
         .map(item => `<li>${item}</li>`)

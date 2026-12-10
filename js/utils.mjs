@@ -4,7 +4,7 @@ export async function loadHeaderFooter() {
 
   if (header) {
     const headerResponse =
-      await fetch("./partials/header.html");
+      await fetch("../partials/header.html");
 
     header.innerHTML =
       await headerResponse.text();
@@ -12,7 +12,7 @@ export async function loadHeaderFooter() {
 
   if (footer) {
     const footerResponse =
-      await fetch("./partials/footer.html");
+      await fetch("../partials/footer.html");
 
     footer.innerHTML =
       await footerResponse.text();
