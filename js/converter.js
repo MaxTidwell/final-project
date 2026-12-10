@@ -10,6 +10,6 @@ convertBtn.addEventListener("click", () => {
 
     saveCalculation({
         type: "Converter",
-        display: `${fahrenheit} F = ${celsius} C`
+        display: `${fahrenheit} F = ${celsius.toFixed(2)} C`
     })
 });
