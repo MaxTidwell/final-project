@@ -1,5 +1,4 @@
 export function saveCalculation(calculation) {
-
     const history = JSON.parse(localStorage.getItem("history")) || [];
 
     history.unshift(calculation);
@@ -15,15 +14,18 @@ export function saveCalculation(calculation) {
 }
 
 export function displayHistory() {
-
-    const historyContainer =
-        document.querySelector("#history");
+    const historyContainer = document.querySelector("#history");
 
     if (!historyContainer) return;
 
     const history = JSON.parse(localStorage.getItem("history")) || [];
 
     historyContainer.innerHTML = history
-        .map(item => `<li>${item}</li>`)
+        .map(item => `
+            <li>
+                <strong>${item.type}</strong>
+                ${item.display}
+            </li>
+        `)
         .join("");
 }

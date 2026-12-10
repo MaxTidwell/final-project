@@ -1,3 +1,5 @@
+import { saveCalculation } from "./history.mjs";
+
 const deriveBtn = document.querySelector("#deriveBtn");
 
 deriveBtn.addEventListener("click", () => {
@@ -5,4 +7,9 @@ deriveBtn.addEventListener("click", () => {
     const derivative = math.derivative(equation, "x");
 
     document.querySelector("#derivativeResult").textContent = derivative.toString();
+
+    saveCalculation({
+        type: "Calculus",
+        display: `d/dx(${equation}) = ${derivative.toString()}`
+    });
 });
